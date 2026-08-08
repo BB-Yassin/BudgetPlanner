@@ -1,0 +1,8 @@
+# Budget Planner - Python requirements
+# Backend runtime (FastAPI + SQLite)
+fastapi>=0.111
+uvicorn>=0.30
+pydantic>=2.7
+
+# Build tooling - packages the FastAPI backend into the Tauri sidecar binary
+pyinstaller>=6.0

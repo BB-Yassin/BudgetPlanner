@@ -1,0 +1,32 @@
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+*.local
+
+# Python
+backend/.venv/
+backend/build/
+backend/dist/
+__pycache__/
+*.py[cod]
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+src-tauri/binaries/
+
+# Data & logs
+*.db
+*.log
+backend.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
